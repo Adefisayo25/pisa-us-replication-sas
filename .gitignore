@@ -1,0 +1,7 @@
+# Raw PISA data is not redistributed here. Download it from the OECD.
+*.xlsx
+!validation/*.xlsx
+*.sas7bdat
+*.csv
+!validation/*.csv
+output/
